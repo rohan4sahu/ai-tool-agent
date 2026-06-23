@@ -30,6 +30,10 @@ frontend/index.html
 
 ## Example Queries
 
-weather in hyderabad
+weather in kalyan
 
-stock price of nvidia
+stock price of tesla
+
+## Demo
+
+![Demo](screenshots/demo.png)
